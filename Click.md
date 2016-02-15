@@ -28,6 +28,8 @@ Click
 
 ## 入力例
 
-| コンテキスト | 検出方法 | 識別値 | 操作 | パラメータ１ | パラメータ２ | パラメータ３ |
-|:---|:---|:---|:---|:---|:---|:---|
-| Native     |by Id | OkButton | Click | (No Use) | (No Use) | (No Use)|
+ID「OkButton」の要素をクリックする
+
+| コンテキスト | 検出方法 | 識別値 | 操作 |
+|:---|:---|:---|:---|
+| Native     |by Id | OkButton | Click |
