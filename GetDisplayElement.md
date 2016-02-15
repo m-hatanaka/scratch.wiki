@@ -21,15 +21,28 @@ ET4Androidでは以下の8種類の検出方法が利用可能となります。
 - by Partial Link Text
 - by Class
 - by Tag Name
-- by Path
+- by XPath
 - by Css
 
 利用するコンテキストによって、検出方法の意味が異なります。
-各コンテキストにおける検出方法へのマッピング詳細はSelendroidの実装に
-従うため、下記サイトをご参照ください。
+各コンテキストにおける検出方法へのマッピング詳細は
+Selendroidの実装に従うため、下記サイトをご参照ください。
 
 - [Nativeコンテキストの検出方法](http://selendroid.io/native.html#findElements)
 - [WebViewコンテキストの検出方法](http://selendroid.io/hybrid.html#findElements)
+
+参考情報として、各コンテキストにおける検出方法の対応表を下記に示します。
+
+|| Nativeコンテキスト | WebViewコンテキスト |
+|:--|:--:|:--:|
+|by Id|⚪︎|⚪︎|
+| by Name|⚪︎|⚪︎|
+| by Link Text|⚪︎|⚪︎|
+| by Partial Link Text|⚪︎|⚪︎|
+| by Class|⚪︎|⚪︎|
+| by Tag Name|⚪︎|⚪︎|
+| by XPath|⚪︎|⚪︎|
+| by Css|×|⚪︎|
 
 ## <a name="TextFilter">表示文言によるフィルタ
 
