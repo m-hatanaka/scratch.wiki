@@ -10,9 +10,7 @@
     1. [[Send Keys]]
     1. [[Clear]]
     1. [[Flick]]
-    1. [[Scroll]]
-    1. [[Drag and Drop By Amount]]
-    1. [[Drag and Drop By Element]]
+    1. [[Drag and Drop]]
   1. チェックコマンド
     1. [[Exists]]
     1. [[Is Displayed]]
