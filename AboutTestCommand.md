@@ -19,10 +19,10 @@
     1. [[Is Selected]]
     1. [[Is Unselected]]
   1. キー操作に関するコマンド
-    1. [[Push Any Key]]
     1. [[Push Back Key]]
     1. [[Push Home Key]]
     1. [[Push Menu Key]]
+    1. [[Push Any Key]]
   1. その他制御コマンド
     1. [[Wait]]
     1. [[Screenshot]]
