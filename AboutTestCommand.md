@@ -1,3 +1,5 @@
+<< [[ExcellentTester4Android]]
+
 # 試験コマンドについて
 
 1. [[画面要素の取得|GetDisplayElement]]
