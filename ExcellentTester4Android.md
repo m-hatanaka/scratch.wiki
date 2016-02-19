@@ -6,3 +6,4 @@ ExcellentTester4Android（以下、「ET4Android」）はスプレッドシー�
 1. [[ツールの操作方法|Manual]]
 1. [[試験票フォーマット|AboutTestSpecFormat]]
 1. [[試験コマンドについて|AboutTestCommand]]
+1. [[FAQ]]
