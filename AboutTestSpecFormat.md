@@ -9,6 +9,8 @@
 
 テストケースをまとめたシートになります。
 
+![List](https://github.com/m-hatanaka/scratch/wiki/img/List.png)
+
 「シート名」列は各テストケースの試験手順を記述したシートの名前を指定します。
 
 「制御コード」列はリストの終端を指定するのに利用します。
@@ -25,6 +27,8 @@
 1. テスト結果
 
 #### テスト手順
+
+![TestCase1](https://github.com/m-hatanaka/scratch/wiki/img/TestCase1.png)
 
 「詳細手順」列には手順の説明を記述します。
 人間が手順を理解するための記述ですので自然言語で記述ください。
@@ -46,11 +50,15 @@
 
 操作内容に関するキーワードを入力します。
 
+![TestCase2](https://github.com/m-hatanaka/scratch/wiki/img/TestCase2.png)
+
 対応コマンドの詳細は[[コマンド一覧|AboutTestCommand]]を参照ください。
 
 #### テスト結果
 
 実行結果が出力される列となります。
+
+![TestCase3](https://github.com/m-hatanaka/scratch/wiki/img/TestCase3.png)
 
 「実施日」列にはその操作が実施された日時が記録されます。
 
