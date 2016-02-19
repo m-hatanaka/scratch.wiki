@@ -1,3 +1,5 @@
+<< [[ExcellentTester4Android]]
+
 ## 操作方法
 
 1. 試験票の登録
