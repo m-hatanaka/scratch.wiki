@@ -50,7 +50,7 @@
 
 操作内容に関するキーワードを入力します。
 
-![TestCase2](https://github.com/m-hatanaka/scratch/wiki/img/TestCase2.png)
+![TestCase2](img/TestCase2.png)
 
 対応コマンドの詳細は[[コマンド一覧|AboutTestCommand]]を参照ください。
 
@@ -58,7 +58,7 @@
 
 実行結果が出力される列となります。
 
-![TestCase3](https://github.com/m-hatanaka/scratch/wiki/img/TestCase3.png)
+![TestCase3](img/TestCase3.png)
 
 「実施日」列にはその操作が実施された日時が記録されます。
 
