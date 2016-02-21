@@ -9,7 +9,7 @@
 
 テストケースをまとめたシートになります。
 
-![List](https://github.com/m-hatanaka/scratch/wiki/img/List.png)
+![List](/img/List.png)
 
 「シート名」列は各テストケースの試験手順を記述したシートの名前を指定します。
 
