@@ -1,3 +1,5 @@
+<< [[ExcellentTester4Android]]
+
 # FAQ
 
 ## エミュレータ上での自動試験はできますか？
