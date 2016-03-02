@@ -14,3 +14,11 @@
 
 Android SDKのインストールと、環境変数「ANDROID_HOME」の設定が必要となります
 
+#### 起動方法
+
+Windowsの場合は「start.bat」をダブルクリックしてください。
+
+Mac OSの場合は「start.command」をダブルクリックしてください。
+
+
+
